@@ -7,7 +7,7 @@
       <div class="bg-[#BFAFF2] rounded-3xl p-12">
         <div class="max-w-3xl">
           <h2 id="testimonial-heading" class="sr-only">
-            Customer Testimonials
+            What our customers say
           </h2>
           <blockquote>
             <p class="text-2xl mb-8 leading-relaxed text-black">
